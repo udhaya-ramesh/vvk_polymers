@@ -1,0 +1,43 @@
+:root {
+  /* Core Palette — Premium Industrial + Clean Technology */
+  --color-primary: #0ea5e9;
+  --color-primary-dark: #0284c7;
+  --color-primary-light: #38bdf8;
+  --color-secondary: #0f172a;
+  --color-navy-deep: #0a1120;
+  --color-navy-surface: #131d31;
+  --color-accent-amber: #f59e0b;
+
+  /* Surfaces & Text */
+  --color-background: #f8fafc;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f1f5f9;
+  --color-text: #0f172a;
+  --color-text-inverse: #f8fafc;
+  --color-muted: #64748b;
+  --color-border: #e2e8f0;
+  --color-border-dark: rgba(148, 163, 184, 0.16);
+
+  /* Radii (PDF Section 21) */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+
+  /* Layout */
+  --container: 1280px;
+
+  /* Transitions (PDF Section 21) */
+  --transition-fast: 180ms;
+  --transition-normal: 350ms;
+  --transition-slow: 700ms;
+
+  /* Shadows */
+  --shadow-soft: 0 10px 30px -12px rgba(10, 17, 32, 0.1);
+  --shadow-card-hover: 0 24px 48px -16px rgba(10, 17, 32, 0.16);
+  --shadow-glow-primary: 0 12px 32px -8px rgba(14, 165, 233, 0.38);
+
+  /* Typography */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
